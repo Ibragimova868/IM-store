@@ -1,0 +1,308 @@
+<!doctype html>
+<html lang="uz">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>IM Store — Top Kiyimlar</title>
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top shadow">
+    <div class="container">
+      <a class="navbar-brand fw-bold text-accent" href="#">IM Store</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="#home">Bosh sahifa</a></li>
+          <li class="nav-item"><a class="nav-link" href="#products">Kiyimlar</a></li>
+          <li class="nav-item"><a class="nav-link" href="#about">Biz haqimizda</a></li>
+          <li class="nav-item"><a class="nav-link" href="#contact">Aloqa</a></li>
+          <li class="nav-item"><a class="nav-link" href="#" data-bs-toggle="modal" data-bs-target="#loginModal">Kirish</a></li>
+          <li class="nav-item"><a class="nav-link" href="#" data-bs-toggle="modal" data-bs-target="#registerModal">Ro‘yxatdan o‘tish</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <section id="home" class="hero d-flex align-items-center text-center text-white">
+    <div class="container">
+      <h1 class="display-4 fw-bold">Top Kiyimlar Siz Uchun</h1>
+      <p class="lead mb-4">Eng zamonaviy kiyimlarni IM Store orqali xarid qiling.</p>
+      <a href="#products" class="btn btn-lg btn-accent">Kiyimlarni ko‘rish</a>
+    </div>
+  </section>
+
+  <!-- Products -->
+  <section id="products" class="py-5">
+    <div class="container">
+      <h2 class="text-center fw-bold mb-4">Ommabop Kiyimlar</h2>
+      <div class="row g-4">
+        <!-- Mahsulotlar -->
+        <div class="col-md-3">
+          <div class="card product-card h-100">
+            <img src="./Без названия.jpg" class="card-img-top" alt="BMW m5 dvoyka">
+            <div class="card-body text-center">
+              <h5 class="card-title">BMW m5 dvoyka</h5>
+              <p class="card-text text-muted">$500</p>
+              <button class="btn btn-accent w-100" onclick="addToCart('BMW m5 dvoyka', 500)">Savatchaga qo‘sh</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-3">
+          <div class="card product-card h-100">
+            <img src="./Без названия (1).jpg" class="card-img-top" alt="Yozgi futbolkalar">
+            <div class="card-body text-center">
+              <h5 class="card-title">Yozgi futbolkalar qizlar uchun</h5>
+              <p class="card-text text-muted">$35</p>
+              <button class="btn btn-accent w-100" onclick="addToCart('Yozgi futbolkalar', 35)">Savatchaga qo‘sh</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-3">
+          <div class="card product-card h-100">
+            <img src="./Без названия (2).jpg" class="card-img-top" alt="Kuzgi yengsiz kurtka">
+            <div class="card-body text-center">
+              <h5 class="card-title">Kuzgi yengsiz kurtka</h5>
+              <p class="card-text text-muted">$120</p>
+              <button class="btn btn-accent w-100" onclick="addToCart('Kuzgi yengsiz kurtka', 120)">Savatchaga qo‘sh</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-3">
+          <div class="card product-card h-100">
+            <img src="./images.jpg"" class="card-img-top" alt="Jinsi shim">
+            <div class="card-body text-center">
+              <h5 class="card-title">Jinsi shim qizlarga</h5>
+              <p class="card-text text-muted">$75</p>
+              <button class="btn btn-accent w-100" onclick="addToCart('Jinsi shim', 75)">Savatchaga qo‘sh</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-3">
+          <div class="card product-card h-100">
+            <img src="./images (1).jpg" class="card-img-top" alt="Rubashka">
+            <div class="card-body text-center">
+              <h5 class="card-title">Rubashka qizlar uchun</h5>
+              <p class="card-text text-muted">$95</p>
+              <button class="btn btn-accent w-100" onclick="addToCart('Rubashka', 95)">Savatchaga qo‘sh</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-3">
+          <div class="card product-card h-100">
+            <img src="./Без названия (3).jpg" class="card-img-top" alt="Kardigan">
+            <div class="card-body text-center">
+              <h5 class="card-title">Maktab forma qizlarga</h5>
+              <p class="card-text text-muted">$80</p>
+              <button class="btn btn-accent w-100" onclick="addToCart('Kardigan', 80)">Savatchaga qo‘sh</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-3">
+          <div class="card product-card h-100">
+            <img src="./Без названия (4).jpg" class="card-img-top" alt="Palto">
+            <div class="card-body text-center">
+              <h5 class="card-title">Palto</h5>
+              <p class="card-text text-muted">$200</p>
+              <button class="btn btn-accent w-100" onclick="addToCart('Palto', 200)">Savatchaga qo‘sh</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-3">
+          <div class="card product-card h-100">
+            <img src="./Без названия (5).jpg" class="card-img-top" alt="Ko‘ylak">
+            <div class="card-body text-center">
+              <h5 class="card-title">Ko‘ylak qizlarga</h5>
+              <p class="card-text text-muted">$140</p>
+              <button class="btn btn-accent w-100" onclick="addToCart('Ko‘ylak', 140)">Savatchaga qo‘sh</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-3">
+          <div class="card product-card h-100">
+            <img src="./a030d6a75e0c29d1dc4380fa997a9831.jpg" class="card-img-top" alt="Shortik">
+            <div class="card-body text-center">
+              <h5 class="card-title">Nike krasovka</h5>
+              <p class="card-text text-muted">$60</p>
+              <button class="btn btn-accent w-100" onclick="addToCart('Shortik', 60)">Savatchaga qo‘sh</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="col-md-3">
+          <div class="card product-card h-100">
+            <img src="./Без названия (6).jpg" class="card-img-top" alt="Karsetli kofta">
+            <div class="card-body text-center">
+              <h5 class="card-title">Trenddagi karsetli kofta</h5>
+              <p class="card-text text-muted">$110</p>
+              <button class="btn btn-accent w-100" onclick="addToCart('Karsetli kofta', 110)">Savatchaga qo‘sh</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" class="py-5 bg-light">
+    <div class="container">
+      <h2 class="fw-bold mb-3 text-center">Biz haqimizda</h2>
+      <p class="text-muted fs-5">
+        IM Store — bu zamonaviy kiyimlar dunyosiga olib kiruvchi brend. Bizning asosiy qadriyatimiz sifat va ishonchdir. 
+        Xaridorlarimizga eng yaxshi kiyimlarni, tezkor yetkazib berishni va qulay xizmatni taklif etamiz. 
+        Har bir mahsulotimiz zamonaviy uslub va yuqori sifatni o‘zida mujassam etgan.
+      </p>
+      <p class="text-muted fs-5">
+        Biz bilan siz doimo trendda bo‘lasiz! Yozgi futbolkalardan tortib qishki paltolargacha, maktab formalaridan tortib kechki liboslarga qadar — hammasini topasiz. 
+        Sizning ishonchingiz biz uchun eng katta yutuqdir!
+      </p>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact" class="py-5">
+    <div class="container">
+      <h2 class="fw-bold text-center mb-4">Aloqa</h2>
+      <div class="row justify-content-center">
+        <div class="col-md-6">
+          <form onsubmit="event.preventDefault();alert('Xabaringiz yuborildi!');">
+            <div class="mb-3">
+              <input type="text" class="form-control" placeholder="Ismingiz" required>
+            </div>
+            <div class="mb-3">
+              <input type="email" class="form-control" placeholder="Email" required>
+            </div>
+            <div class="mb-3">
+              <textarea class="form-control" rows="4" placeholder="Xabaringiz" required></textarea>
+            </div>
+            <button type="submit" class="btn btn-accent w-100">Yuborish</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="bg-dark text-white text-center py-3">
+    <p class="mb-0">© <span id="year"></span> IM Store. Barcha huquqlar himoyalangan.</p>
+  </footer>
+
+  <!-- Floating Cart -->
+  <div id="cartIcon" class="cart-icon" onclick="toggleCart()">
+    🛒 <span id="cartCount" class="badge bg-danger">0</span>
+  </div>
+
+  <div id="cartBox" class="cart-box shadow">
+    <h5 class="mb-3">Savatcha</h5>
+    <ul id="cartItems" class="list-group mb-3"></ul>
+    <p><strong>Jami:</strong> $<span id="cartTotal">0</span></p>
+    <button class="btn btn-sm btn-accent w-100" onclick="checkout()">To‘lovga o‘tish</button>
+  </div>
+
+  <!-- Login Modal -->
+  <div class="modal fade" id="loginModal" tabindex="-1">
+    <div class="modal-dialog">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title">Kirish</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+        </div>
+        <div class="modal-body">
+          <form onsubmit="event.preventDefault();alert('Kirish amalga oshdi!');">
+            <div class="mb-3">
+              <input type="email" class="form-control" placeholder="Email" required>
+            </div>
+            <div class="mb-3">
+              <input type="password" class="form-control" placeholder="Parol" required>
+            </div>
+            <button type="submit" class="btn btn-accent w-100">Kirish</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Register Modal -->
+  <div class="modal fade" id="registerModal" tabindex="-1">
+    <div class="modal-dialog">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h5 class="modal-title">Ro‘yxatdan o‘tish</h5>
+          <button type="button" class="btn-close" data-bs-dismiss="modal"></button>
+        </div>
+        <div class="modal-body">
+          <form onsubmit="event.preventDefault();alert('Ro‘yxatdan o‘tish muvaffaqiyatli!');">
+            <div class="mb-3">
+              <input type="text" class="form-control" placeholder="Ism Familiya" required>
+            </div>
+            <div class="mb-3">
+              <input type="email" class="form-control" placeholder="Email" required>
+            </div>
+            <div class="mb-3">
+              <input type="password" class="form-control" placeholder="Parol" required>
+            </div>
+            <div class="mb-3">
+              <input type="password" class="form-control" placeholder="Parolni tasdiqlang" required>
+            </div>
+            <button type="submit" class="btn btn-accent w-100">Ro‘yxatdan o‘tish</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    let cart = [];
+    function addToCart(name, price) {
+      cart.push({name, price});
+      renderCart();
+    }
+    function renderCart() {
+      let cartItems = document.getElementById('cartItems');
+      let cartCount = document.getElementById('cartCount');
+      let cartTotal = document.getElementById('cartTotal');
+      cartItems.innerHTML = '';
+      cart.forEach((item, index) => {
+        let li = document.createElement('li');
+        li.className = 'list-group-item d-flex justify-content-between align-items-center';
+        li.innerHTML = `${item.name} - $${item.price} <button class="btn btn-sm btn-outline-danger" onclick="removeItem(${index})">×</button>`;
+        cartItems.appendChild(li);
+      });
+      cartCount.textContent = cart.length;
+      cartTotal.textContent = cart.reduce((sum, i)=>sum+i.price, 0);
+    }
+    function removeItem(i) {
+      cart.splice(i,1);
+      renderCart();
+    }
+    function checkout() {
+      if(cart.length===0) return alert('Savatcha bo‘sh');
+      alert('To‘lov jarayoni (demo). Jami: $' + cart.reduce((s,i)=>s+i.price,0));
+    }
+    function toggleCart() {
+      document.getElementById('cartBox').classList.toggle('open');
+    }
+  </script>
+</body>
+</html>
